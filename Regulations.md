@@ -3,10 +3,17 @@ The regulatory framework for blockchain-based projects is complex. Our current l
 ### Topics
 
 Regulating Blockchain's architectural layers
+
 Securities regulations
+
 AMC / KYC regulations
+
 Consumer protection regulations
+
 Money transmission regulations
+
 Data Protection / GDPR
+
 Tax Law
+
 Jurisdiction comparative analysis
