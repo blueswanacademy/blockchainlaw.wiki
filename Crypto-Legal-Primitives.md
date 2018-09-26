@@ -1,4 +1,4 @@
-# Module 2: The emergence of Crypto Legal Primitives
+## Module 2:  Crypto Legal Primitives
 
 In this module we will study the emergence of legal crypto primitives. Primitives are self-sustaining building blocks that will serve as the foundation for enabling and enforcing digital rights. Some of these primitives may include:
 
