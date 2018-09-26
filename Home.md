@@ -10,7 +10,7 @@ This is the wiki covering all the content and information on the future of law.
 
 [DAOs](https://github.com/blueswanacademy/blockchainlaw/wiki/DAOs)
 
-Governance
+[Governance](https://github.com/blueswanacademy/blockchainlaw/wiki/Governance)
 
 Regulations
 
