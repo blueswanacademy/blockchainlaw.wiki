@@ -3,5 +3,7 @@ A Smart Contract is decentralised code that can move money or any type of digita
 Contents
 
 Smart Contracts v. Legal Contracts
+
 Smart Contract drafting
+
 Smart contract arbitration
