@@ -8,7 +8,7 @@ This is the wiki covering all the content and information on the future of law.
 
 [Smart Contracts](https://github.com/blueswanacademy/blockchainlaw/wiki/Smart-Contracts)
 
-DAOs
+[DAOs](https://github.com/blueswanacademy/blockchainlaw/wiki/DAOs)
 
 Governance
 
