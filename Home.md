@@ -14,4 +14,4 @@ This is the wiki covering all the content and information on the future of law.
 
 [Regulations](https://github.com/blueswanacademy/blockchainlaw/wiki/Regulations)
 
-Use cases and legal apps
+[Use cases and legal apps](https://github.com/blueswanacademy/blockchainlaw/wiki/Use-cases---&--legal-apps)
