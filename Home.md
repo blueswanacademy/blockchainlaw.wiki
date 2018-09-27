@@ -4,6 +4,8 @@ This is the wiki covering all the content and information on the future of law.
 
 ### **Contents**
 
+adssdasdas
+
 [Crypto Legal Primitives](https://github.com/blueswanacademy/blockchainlaw/wiki/Crypto-Legal-Primitives)
 
 [Smart Contracts](https://github.com/blueswanacademy/blockchainlaw/wiki/Smart-Contracts)
