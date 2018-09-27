@@ -4,7 +4,7 @@ This is the wiki covering all the content and information on the future of law.
 
 ### **Contents**
 
-
+Edited on 27.9.2018 by Tejas
 
 [Crypto Legal Primitives](https://github.com/blueswanacademy/blockchainlaw/wiki/Crypto-Legal-Primitives)
 
