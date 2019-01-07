@@ -86,6 +86,10 @@ Hanson, Robin: Futarchy: Vote Values but bet Beliefs (2013)
 http://mason.gmu.edu/~rhanson/futarchy.html
 	[cryptoeconomy]; [governance]
 
+Herian, Robert: Regulating Blockchain
+file:///Users/Juan/Downloads/Regulating_Blockchain_Critical_Perspectives_in_Law.pdf
+[regulation] [ideology]
+
 Hoegner, Stuart (Editor): The Law of Bitcoin, iUniverse, (2015)
 	[crypto law] [regulation] [Bitcoin]
 
