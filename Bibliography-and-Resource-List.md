@@ -129,6 +129,9 @@ Nassem, Nicholas Taleb: Skin in the Game, Random House Publishing Group (2018)
 Norta, Alex, et. al. Self Aware Agent-supported contract management  on 	Blockchains for Legal Accountability: https://docs.agrello.org/Agrello-Self-	Aware_Whitepaper-English.pdf
 	[crypto law] [smart contracts]
 
+North, Douglass: Institutions, institutional change and economic performance (1990)
+[Economy]
+
   Perley, Buck: Crypto Governance (2017): https://medium.com/@BuckPerley/crypto-governance-f1318affbbe0
 	[crypto law] [governance] 
 
@@ -161,6 +164,11 @@ Reidenberg, Joe: Lex Informatica: The formulation of information policy rules by
 
 University of Nicosia, Introduction to Digital Currencies MOOC DFIN – 511, Session 3:                   Basics of Cryptocurrencies: Cryptography, Transactions and Mining
              [cryptoeconomy] [cryptocurrencies]
+
+Young, Karen: Blockchian, Transactional Security and the Promise of Auroamted Law Enforcement (2017)
+
+Weber, Max : General Economic Theory, 1927     [Economy]
+
 	
 Van Tilborg, Henk and Sushil Jajodia, eds. Encyclopedia of Cryptography and Security, NY, Springer Science & Business Media, 2014
               [tech] [cryptography]
