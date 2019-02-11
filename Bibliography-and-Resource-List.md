@@ -97,6 +97,9 @@ Horne, Jakob, The Emergence of CryptoEconomic Incentives
 https://blog.coinbase.com/the-emergence-of-cryptoeconomic-primitives-14ef3300cc10
 [cryptoeconomy]; [governance]
 
+Hughes, Eric: A Cypherpunk Maniphesto" 1993
+[ideology], [cypherpunk]
+
 King, Ryan John https://blog.foam.space/foam-token-curated-registries-for- geographic-points-of-interest-60d3c043f183
 	[cryptoeconomy] [Token curated Registries] [Geospatial Markets]
 
