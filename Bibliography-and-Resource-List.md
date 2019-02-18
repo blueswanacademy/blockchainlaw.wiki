@@ -100,6 +100,10 @@ https://blog.coinbase.com/the-emergence-of-cryptoeconomic-primitives-14ef3300cc1
 Hughes, Eric: A Cypherpunk Maniphesto" 1993
 [ideology], [cypherpunk]
 
+Inge, Lange   is-plutocratic-on-chain-governance-really-a-bad-thing
+https://medium.com/mosaic-network-blog/is-plutocratic-on-chain-governance-really-a-bad-thing-68132700205c
+[governance]
+
 King, Ryan John https://blog.foam.space/foam-token-curated-registries-for- geographic-points-of-interest-60d3c043f183
 	[cryptoeconomy] [Token curated Registries] [Geospatial Markets]
 
