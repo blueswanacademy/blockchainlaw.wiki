@@ -34,7 +34,11 @@ Buterin, Vitalik: The meaning of decentralization, (2017)        https://medium.
 
 Buterin, Vitalik: Notes on Blockchain Governance
 https://vitalik.ca/general/2017/12/17/voting.html	
-[cryptoeconomy]; [governance]		
+[cryptoeconomy]; [governance]	
+
+Chamber of Digital Commerce 
+file:///Users/Juan/Downloads/Smart-Contracts-Whitepaper-WEB.pdf	
+[Smart Contracts] 
 
 Clack, Bakshi, Braine, Smart Contracts Templates: essential requirements and design 	options (2016),  https://arxiv.org/pdf/1612.04496.pdf
 	[crypto law] [smart contracts]
