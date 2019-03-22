@@ -3,6 +3,10 @@
 Alchian, Demsetz: The Property Right Paradigm, The Journal of Economic History, Vol. 33, No. 1 (1973)
 	[crypto law]; [ownership rights]
 
+Bacon et. al. BLOCKCHAIN DEMYSTIFIED: A TECHNICAL AND LEGAL INTRODUCTION TO DISTRIBUTED AND CENTRALISED LEDGERS
+[regulations]      https://jolt.richmond.edu/files/2018/11/Michelsetal-Final-1.pdf
+
+
 Baran, Paul: On Distributed Communications (1964)
 	[tech], [decentralization]
 
